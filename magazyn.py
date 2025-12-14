@@ -41,3 +41,20 @@ if inventory:
         st.write(f"- {item} (Ilość: {count})")
 else:
     st.write('Magazyn jest pusty.')
+
+st.markdown(
+    """
+    <style>
+    .stApp { /* This targets the main application container */
+        background-color: #f0f2f6; /* Light gray background */
+        /* If you want to use an image, uncomment the lines below and replace the URL */
+        /* background-image: url("https://images.unsplash.com/photo-1542831371-29b01017e47a?q=80&fm=jpg"); */
+        /* background-size: cover; */
+        /* background-position: center; */
+        /* background-repeat: no-repeat; */
+        /* background-attachment: fixed; */
+    }
+    </style>
+    """,
+    unsafe_allow_html=True
+)
